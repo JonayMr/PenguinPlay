@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#17231c"/>
+  <circle cx="256" cy="256" r="192" fill="#22382a"/>
+  <text x="256" y="337" text-anchor="middle" font-family="Noto Color Emoji, sans-serif" font-size="260" fill="#f2f1e9">🐧</text>
+</svg>
